@@ -36,4 +36,4 @@ The project focuses on one strength limitation and one in-gym interruption. Exis
 
 ## AI use
 
-ChatGPT — helped draft the idea and proposed the narrower, strength-based audience. Student changes: [record actual changes after review].
+ChatGPT was used to refine the project scope, organize the idea and improve the English wording.

@@ -4,17 +4,17 @@ SwapSet helps beginner gym-goers who cannot yet do an unassisted pull-up find a 
 
 Student: Oğul Temel  
 Platform: iOS (mobile)  
-Figma design file: Pending  
+Figma design file: https://www.figma.com/design/ttvYQiWKahsa080UFARgM8/ux-project-ogul?node-id=0-1&t=gh3DtxDe31kAFKPb-1  
 FigJam research board: Pending  
 Prototype: Pending (Step 6)
 
 ## Project history
 
-I initially explored SwapSet, then researched an alternative concept, RackMap. I returned to SwapSet with a narrower user group and task. This repository is a fresh workspace for the final direction; the earlier repository contains the initial exploration: https://github.com/ogultemel/ux_project (verify this link before submission).
+I initially explored SwapSet, then researched an alternative concept, RackMap. I returned to SwapSet with a narrower user group and task. This repository is a fresh workspace for the final direction; the earlier repository contains the initial exploration: https://github.com/ogultemel/ux_project.
 
 ## Status
 
-- [ ] Step 1 · Idea and references (due: session 2)
+- [x] Step 1 · Idea and references (due: session 2)
 - [ ] Step 2 · Benchmark and interviews (due: session 3)
 - [ ] Step 3 · Insights, persona, journey map, problem (due: session 4)
 - [ ] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
