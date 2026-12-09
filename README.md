@@ -1,2 +1,28 @@
-# ux-project
-SwapSet – UX Design Semester Project
+# SwapSet
+
+SwapSet helps beginner gym-goers who cannot yet do an unassisted pull-up find a replacement back exercise when their planned equipment is occupied.
+
+Student: Oğul Temel  
+Platform: iOS (mobile)  
+Figma design file: Pending  
+FigJam research board: Pending  
+Prototype: Pending (Step 6)
+
+## Project history
+
+I initially explored SwapSet, then researched an alternative concept, RackMap. I returned to SwapSet with a narrower user group and task. This repository is a fresh workspace for the final direction; the earlier repository contains the initial exploration: https://github.com/ogultemel/ux_project (verify this link before submission).
+
+## Status
+
+- [ ] Step 1 · Idea and references (due: session 2)
+- [ ] Step 2 · Benchmark and interviews (due: session 3)
+- [ ] Step 3 · Insights, persona, journey map, problem (due: session 4)
+- [ ] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
+- [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
+- [ ] Step 6 · Prototype, test, case study (due: final review)
+
+## AI use (whole project)
+
+ChatGPT — assisted with the project outline, draft wording, reference leads and research templates. Student edits and verification: [record actual changes here after reviewing]. Further AI use is documented in each relevant file.
+
+This is a UX prototype, not a medical assessment or an exercise prescription. The proposed strength-based target group still needs participant research and instructor feedback. Example exercise data in the prototype are hypothetical unless explicitly sourced.
