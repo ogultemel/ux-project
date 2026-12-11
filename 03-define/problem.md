@@ -1,10 +1,10 @@
-# Problem statement
+# Problem statement — provisional
 
-Pending synthesis.
+Beginner gym-goers who cannot yet perform an unassisted pull-up may need a clearer way to find an alternative back exercise when planned equipment is occupied, because a general replacement list can contain movements that do not match the original target or the available equipment.
 
-[Persona] needs a way to [need] because [insight]. Today they [workaround], which fails when [situation].
+How might we help them identify and select a relevant replacement for the current session without creating or editing an entire workout?
 
-Five How Might We questions, one chosen with evidence-based reason.
+Basis: project hypothesis and [Hevy benchmark](../02-research/benchmark.md). Participant evidence is pending.
 
 ## AI use
-ChatGPT — supplied a blank structure. Record further use and actual student edits here.
+I used ChatGPT to help formulate the problem statement.

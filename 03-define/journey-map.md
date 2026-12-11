@@ -1,10 +1,14 @@
-# Current-state journey map
+# Hypothetical current journey
 
-Pending actual research.
+This is a scenario map for early design, not an observed participant journey.
 
-Five stages; actions, thoughts, feelings, pain points, opportunities. Identify worst stage and evidence.
-
-[Journey map](img/journey-map.png).
+| Stage | Possible action | Possible difficulty | Opportunity |
+|---|---|---|---|
+| Arrive | Follow the planned workout | Cable station occupied | Start a quick swap |
+| Look for help | Open an exercise library or replacement menu | Action can be hidden | Clearly label Swap exercise |
+| Narrow options | Check equipment and muscle groups | Equipment-only results may be irrelevant (Hevy evidence) | Keep original target and use availability |
+| Decide | Review exercise names and pictures | Unsure about suitability | Explain match and limitations |
+| Continue | Choose a replacement for today | Potential confusion about permanence | Confirm session-only change |
 
 ## AI use
-ChatGPT — supplied a blank structure. Record further use and actual student edits here.
+I used ChatGPT to structure a hypothetical user journey.

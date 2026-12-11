@@ -1,8 +1,14 @@
-# Persona
+# Provisional persona — hypothesis, not a research participant
 
-Pending actual research.
+**Alex**, fictional beginner gym-goer. Uses a phone between sets, trains back with gym equipment and cannot yet perform an unassisted pull-up.
 
-Name and situation / goal in their words / three behaviours / three frustrations / context (device, time, place, connectivity) / two real quotes with P-codes. Trace each part to actual notes.
+**Goal:** Continue a planned back workout when the cable machine is busy.
+
+**Potential frustrations:** unfamiliar exercise names, irrelevant replacement options, uncertainty over required equipment, and an unnecessary change to a full workout plan.
+
+**Potential needs:** a short list of relevant movements, clear equipment requirements, understandable exercise illustrations and a session-only confirmation.
+
+**Evidence status:** The target group is a project assumption. Product friction is informed by the Hevy walkthrough; user behaviours and preferences are not yet validated.
 
 ## AI use
-ChatGPT — supplied a blank structure. Record further use and actual student edits here.
+I used ChatGPT to draft a fictional persona based on the project scope and product observations.
