@@ -1,10 +1,10 @@
-# Sitemap
+# Sitemap and user flow — draft
 
-Pending card sort.
+Home → Select exercise → Available equipment → Alternatives → Exercise details → Swap confirmed.
 
-Screen groups, navigation pattern and reason.
+Branches: Alternatives → No matches → Available equipment; Alternatives → Error → Retry alternatives. Exercise details → Back to alternatives. Confirmation → Home.
 
-[User flow](img/user-flow.png) / [Wireframes](img/wireframes.png).
+All primary screens offer back navigation where relevant. The prototype is local and does not include accounts, live gym equipment status or medical advice.
 
 ## AI use
-ChatGPT — supplied a blank structure. Record further use and actual student edits here.
+I used ChatGPT to help draft the navigation flow.
