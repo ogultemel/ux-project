@@ -19,3 +19,6 @@ Product observations and design hypotheses are separated below. Copy each line o
 
 ## AI use
 I used ChatGPT to draft the grouping and distinguish observed product behavior from design hypotheses.
+
+## Board overview
+![Affinity map](img/affinity-map.png)

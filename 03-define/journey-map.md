@@ -12,3 +12,6 @@ This is a scenario map for early design, not an observed participant journey.
 
 ## AI use
 I used ChatGPT to structure a hypothetical user journey.
+
+## Board overview
+![Journey map](img/journey-map.png)

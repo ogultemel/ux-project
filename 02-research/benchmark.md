@@ -127,3 +127,6 @@ The competitors already support exercise replacement, and some personalize recom
 
 ## AI use
 I used ChatGPT to research public product documentation, organize the comparison and draft the English analysis. I tested Hevy myself and captured the screenshots. Fitbod and JEFIT were reviewed through documentation rather than tested directly.
+
+## Additional review evidence
+See [public review notes](public-review-notes.md) for two public excerpts per competitor. Star ratings are not verified.

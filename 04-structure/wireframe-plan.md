@@ -17,3 +17,6 @@ Use a separate prototype path or variant to demonstrate no matches and error sta
 
 ## AI use
 I used ChatGPT to draft the screen content and navigation plan.
+
+## Figma wireframe overview
+![Eight wireframes](img/wireframes-overview.png)

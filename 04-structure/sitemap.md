@@ -8,3 +8,6 @@ All primary screens offer back navigation where relevant. The prototype is local
 
 ## AI use
 I used ChatGPT to help draft the navigation flow.
+
+## User flow diagram
+![User flow](img/user-flow.png)
