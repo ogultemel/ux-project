@@ -1,6 +1,6 @@
 # Affinity map — FigJam content
 
-Product observations and design hypotheses are separated below. Copy each line onto a sticky note and group them under the three headings.
+I grouped my product observations and design hypotheses under three themes in FigJam, keeping the observations separate from my assumptions.
 
 ## Finding a replacement
 - Observed: Replace Exercise is inside the overflow menu in Hevy.
@@ -21,5 +21,5 @@ Product observations and design hypotheses are separated below. Copy each line o
 I used ChatGPT to draft the grouping and distinguish observed product behavior from design hypotheses.
 
 ## Board overview
-The board image documents the earlier, narrower example scenario.
+My board shows the focused scenario I used during the initial design stage.
 ![Affinity map](img/affinity-map.png)

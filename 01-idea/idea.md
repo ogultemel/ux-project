@@ -6,7 +6,7 @@ SwapSet helps gym-goers find a suitable alternative when they cannot perform the
 
 ## Who it is for
 
-Gym-goers, particularly beginners, who need to replace a planned exercise they cannot perform or cannot access. The first implementation concentrates on back and rear-shoulder exercises rather than all muscle groups.
+I am designing SwapSet for gym-goers, particularly beginners, who need to replace an exercise they cannot perform or access. For the first version, I focused on back and rear-shoulder exercises rather than all muscle groups.
 
 ## The problem (hypothesis)
 
@@ -18,7 +18,7 @@ Choose the exercise to replace → select available equipment → compare altern
 
 ## Platform
 
-A mobile-first web application, with an iOS-style Figma prototype. The original research scenario uses a lat pulldown, dumbbells and a bench; it is one example, not the only intended use.
+I chose a mobile-first web application and an iOS-style Figma prototype. In my initial research scenario, I used a lat pulldown, dumbbells and a bench as an example.
 
 ## Out of scope
 
@@ -26,4 +26,4 @@ Full workout tracking, accounts, live equipment occupancy, medical advice and a 
 
 ## AI use
 
-ChatGPT assisted with concept wording and documentation. The target user and needs remain design hypotheses pending participant validation.
+I used ChatGPT to help refine my concept and documentation. My assumptions about the target audience and their needs still need participant validation.

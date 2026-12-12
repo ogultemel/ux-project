@@ -4,7 +4,7 @@ Open Exercise Art / Alex Mollard — https://github.com/AlexMollard/Open-Exercis
 Artwork licence: Creative Commons Attribution-ShareAlike 4.0 International — https://creativecommons.org/licenses/by-sa/4.0/
 Source SVGs are displayed unmodified. They are AI-generated source illustrations reviewed by the publisher, not a medical or coaching reference. The app maps catalogue names to exercise IDs; exact visual accuracy has not been independently reviewed.
 
-The home illustration and equipment pictograms are original SVG interface assets generated with AI assistance for SwapSet; not part of Open Exercise Art. Unmapped exercises use equipment icons, not a misleading substitute movement illustration.
+I used AI assistance to create the home illustration and equipment pictograms for SwapSet. These SVG assets are separate from Open Exercise Art. Unmapped exercises use equipment icons, not a misleading substitute movement illustration.
 
 ## Source mapping
 - Lat Pulldown (Cable): https://alexmollard.github.io/Open-Exercise-Art/svg/lat-pulldown.svg

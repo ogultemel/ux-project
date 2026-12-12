@@ -1,6 +1,6 @@
 # Public review notes
 
-These are public App Store reviews, not interviews. Individual star ratings could not be verified from the accessible page text.
+I collected these excerpts from public App Store reviews rather than interviews. I could not verify individual star ratings from the accessible page text.
 
 | App | Short excerpt | Review title and date | Design relevance |
 | --- | --- | --- | --- |

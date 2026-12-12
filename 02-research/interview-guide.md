@@ -1,6 +1,6 @@
 # Interview guide — 15–20 minutes
 
-Topic: how gym-goers replace a planned exercise when they cannot perform it or access the equipment. Do not introduce the app idea during the interview.
+My research topic is how gym-goers replace a planned exercise when they cannot perform it or access the equipment. I would avoid introducing my app idea during the interview.
 
 1. Thanks for your time. I am studying how people adapt their workouts when a planned exercise is difficult or its equipment is unavailable. There are no wrong answers.
 2. May I take anonymous notes? These notes may be included in a public class repository. I will not record your name or contact details. You can stop at any time.
@@ -15,9 +15,9 @@ Topic: how gym-goers replace a planned exercise when they cannot perform it or a
 
 Probes: Why? / Tell me more. / What happened then? / Can you show me?
 
-Recruitment: gym-goers, especially beginners, who have had to replace a planned exercise. This is a proposed recruitment criterion, not a claim that interviews were conducted.
+For recruitment, I would focus on gym-goers, especially beginners, who have had to replace a planned exercise.
 
-Example observation prompt: In a competitor app with Lat Pulldown already in a workout, imagine the cable machine is occupied, dumbbells and a bench are free, and an unassisted pull-up is not an option. Find and select a replacement. Observe without coaching; note taps, hesitations and outcome.
+Example observation prompt: In a competitor app with Lat Pulldown already in a workout, imagine the cable machine is occupied, dumbbells and a bench are free, and an unassisted pull-up is not an option. Find and select a replacement. I would observe without coaching and note taps, hesitations and the outcome.
 
 ## AI use
 I used ChatGPT to adapt the interview questions to the project.

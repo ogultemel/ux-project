@@ -4,7 +4,7 @@ Gym-goers, especially beginners, may struggle to identify a relevant replacement
 
 How might we help users find and compare an alternative for their current session without rebuilding an entire workout?
 
-Basis: project hypothesis and [Hevy benchmark](../02-research/benchmark.md). The initial benchmark focused on back training as a concrete example. Participant evidence is pending.
+I based this problem statement on my project hypothesis and [Hevy benchmark](../02-research/benchmark.md). I focused on back training as a concrete example in my initial benchmark. I have not yet validated the problem with participants.
 
 ## AI use
 I used ChatGPT to help formulate and revise the problem statement.

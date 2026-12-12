@@ -1,6 +1,6 @@
 # Wireframe plan
 
-Figma page: 03 Wireframes. Frame size: 390 × 844. Start with grayscale blocks and text. Use a single main action per screen and keep navigation consistent.
+I designed eight grayscale wireframes on my 03 Wireframes page in Figma, using 390 × 844 frames. I focused on one main action per screen and consistent navigation.
 
 | Frame | Content | Main action | Destination |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Figma page: 03 Wireframes. Frame size: 390 × 844. Start with grayscale blocks a
 | 07 No matches | No matching exercises, change equipment prompt | Edit equipment | 03 |
 | 08 Error state | Could not load alternatives | Try again | 04 |
 
-The wireframes show the original back-training example rather than every possible exercise. The working web application uses dynamic lists and a reusable details screen. Use a separate prototype path or variant to demonstrate no matches and error states. The prototype presents example alternatives rather than personalized exercise prescriptions. A dumbbell row is a horizontal pull, not an identical replacement for a lat pulldown.
+My wireframes show the original back-training example rather than every possible exercise. My working web application uses dynamic lists and a reusable details screen. I also designed separate screens for no matches and errors. The prototype presents example alternatives rather than personalized exercise prescriptions. A dumbbell row is a horizontal pull, not an identical replacement for a lat pulldown.
 
 ## AI use
 I used ChatGPT to draft the screen content and navigation plan.

@@ -1,7 +1,7 @@
 # Session 5 — UI Design
 
 ## Visual direction
-A mobile-first sports interface with dark backgrounds, high-contrast typography and clear action states.
+I chose a mobile-first sports interface with dark backgrounds, high-contrast typography and clear action states.
 
 ## Colour palette
 - Carbon Black #101010
@@ -16,10 +16,10 @@ A mobile-first sports interface with dark backgrounds, high-contrast typography 
 Barlow Condensed ExtraBold Italic for headlines; Inter for interface text.
 
 ## Screens
-Home, Select Exercise, Available Equipment, Alternatives, Exercise Details, Swap Confirmed, No Matches, Error State. The Figma screens show the original lat-pulldown example; the web implementation uses dynamic exercise data.
+Home, Select Exercise, Available Equipment, Alternatives, Exercise Details, Swap Confirmed, No Matches, Error State. I used the original lat-pulldown example in my Figma screens, while the web implementation uses dynamic exercise data.
 
 ## Accessibility and heuristic review
-Primary actions have clear labels. Selected equipment uses an outline and a checkmark rather than colour alone. The interface offers back navigation, equipment editing, undo and retry. Formal accessibility and participant testing have not been completed.
+I gave primary actions clear labels and used both an outline and a checkmark for selected equipment, rather than relying on colour alone. I included back navigation, equipment editing, undo and retry. I have not completed formal accessibility or participant testing.
 
 ## AI use
-ChatGPT assisted with design direction, layout recommendations and documentation. The student assembled and adjusted the interface in Figma.
+I used ChatGPT to explore visual directions, layout ideas and documentation. I assembled and adjusted the interface in Figma myself.

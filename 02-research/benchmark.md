@@ -2,11 +2,11 @@
 
 ## Main task
 
-The original benchmark used a specific example: find and select a replacement for a lat pulldown when the machine is occupied, dumbbells and a bench are available, and the hypothetical user cannot perform an unassisted pull-up. The broader product task is to replace any planned exercise the user cannot perform or access within the supported catalog.
+For my original benchmark, I used a specific example: find and select a replacement for a lat pulldown when the machine is occupied, dumbbells and a bench are available, and the hypothetical user cannot perform an unassisted pull-up. My broader goal is to help users replace any planned exercise they cannot perform or access within the supported catalog.
 
 ## Method
 
-I explored Hevy on my iPhone on 9 December 2026. Fitbod and JEFIT currently have documentation-based walkthroughs pending hands-on testing. The starting point is an existing workout containing the exercise; account setup is excluded. I counted five taps during my Hevy attempt. Estimated interactions for the other apps are not measured results.
+I explored Hevy on my iPhone on 9 December 2026. I reviewed Fitbod and JEFIT through their documentation; I have not tested them directly. The starting point is an existing workout containing the exercise; account setup is excluded. I counted five taps during my Hevy attempt. Estimated interactions for the other apps are not measured results.
 
 ## Comparison
 
@@ -22,7 +22,7 @@ I explored Hevy on my iPhone on 9 December 2026. Fitbod and JEFIT currently have
 
 ### Hands-on walkthrough — 9 December 2026
 
-The test began with Lat Pulldown (Cable) already in an active workout. I counted five taps during the attempt. The screenshots establish the sequence of visible screens, but do not independently establish the exact number of taps or whether all filter confirmation taps were counted.
+The test began with Lat Pulldown (Cable) already in an active workout. I counted five taps during the attempt. I captured screenshots of the visible screens, but I cannot confirm from those images alone whether I counted every filter confirmation tap.
 
 | Screen | Action or result | Evidence |
 | --- | --- | --- |
@@ -105,14 +105,14 @@ Sources: [Exercise screen guide and screenshots](https://www.jefit.com/blog/upco
 
 ## Review evidence
 
-Public App Store comments identify possible usability concerns. The individual star ratings were not available in the retrieved text, so these excerpts are not yet verified as 1–2-star reviews.
+I reviewed public App Store comments for possible usability concerns. I could not verify the individual star ratings for these excerpts.
 
 | App | Short verbatim excerpt | Review source |
 | --- | --- | --- |
 | Fitbod | “once the work out is started you are not allowed to navigate the rest of the very limited app” | [App Store, Great alternative to expensive personal trainer, 9 Dec 2024](https://apps.apple.com/us/app/fitbod-workout-gym-planner/id1041517543?see-all=reviews) |
 | JEFIT | “More and more pop up prompts are added each time” | [App Store, Core functionality is there but always disappointed, 26 Oct 2020](https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000?see-all=reviews) |
 
-Older reviews may describe previous versions. Two verified 1–2-star excerpts per competitor remain to be collected: [Hevy](https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350?see-all=reviews), [Fitbod](https://apps.apple.com/us/app/fitbod-workout-gym-planner/id1041517543?see-all=reviews), [JEFIT](https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000?see-all=reviews).
+Older reviews may describe previous versions. I would still need to verify two 1–2-star excerpts per competitor: [Hevy](https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350?see-all=reviews), [Fitbod](https://apps.apple.com/us/app/fitbod-workout-gym-planner/id1041517543?see-all=reviews), [JEFIT](https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000?see-all=reviews).
 
 ## Patterns to reuse
 
@@ -123,7 +123,7 @@ Older reviews may describe previous versions. Two verified 1–2-star excerpts p
 
 ## Gaps to investigate
 
-The competitors already support exercise replacement, and some personalize recommendations using experience level and equipment. A potential opportunity for SwapSet is a shorter, standalone workflow retaining the original muscle target while filtering by equipment that is available at this moment and explaining movement differences. None of the reviewed sources demonstrates that exact workflow, but this is not proof that competitors lack it. Interviews and direct testing are needed to determine whether the difference is meaningful.
+The competitors already support exercise replacement, and some personalize recommendations using experience level and equipment. I see an opportunity for SwapSet to offer a shorter, standalone workflow that retains the original muscle target, filters by currently available equipment and explains movement differences. I did not find that exact workflow in the sources I reviewed, but that does not establish that competitors lack it. I would need interviews and direct testing to validate this opportunity.
 
 ## AI use
 I used ChatGPT to research public product documentation, organize the comparison and draft the English analysis. I tested Hevy myself and captured the screenshots. Fitbod and JEFIT were reviewed through documentation rather than tested directly.

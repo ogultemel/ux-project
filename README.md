@@ -12,9 +12,9 @@ SwapSet helps gym-goers find a suitable alternative when they cannot perform the
 
 ## Project concept
 
-A planned exercise may be too difficult, unfamiliar or unavailable because the required equipment is occupied. SwapSet lets the user choose that exercise, select available equipment, compare relevant replacements and confirm a temporary swap. The user can also undo the selection.
+I designed SwapSet for situations where a planned exercise is too difficult, unfamiliar or unavailable because the equipment is occupied. Users choose the exercise they want to replace, select the equipment they can use, compare alternatives and confirm a temporary swap. They can also undo their choice.
 
-The first implementation focuses on a curated catalog of 30 back and rear-shoulder exercises. It is not a full-body exercise library. The lat pulldown and pull-up scenario in the research and Figma files is an example of the original focused design, not a restriction on the overall product concept. The web application ranks matches by shared muscle targets, movement category and difficulty; it does not assess injuries or guarantee that a suggested movement is suitable for every individual.
+For my first implementation, I focused on a catalog of 30 back and rear-shoulder exercises rather than a full-body library. I used the lat pulldown and pull-up scenario in my research and Figma prototype as one example of how SwapSet could be used. The web application ranks matches by shared muscle targets, movement category and difficulty; it does not assess injuries or guarantee that a suggested movement is suitable for every individual.
 
 ## Project links
 
@@ -43,4 +43,4 @@ Open `SwapSet-app/index.html` using Live Server in VS Code. No account or API ke
 
 ## Research and AI disclosure
 
-The Hevy walkthrough was a hands-on self-observation; other competitor comparisons use documentation and public sources. Design scenarios and the persona are hypotheses, not participant interviews. Formal participant validation remains incomplete. ChatGPT assisted with research organization, English drafting, design suggestions, code and the exercise catalog. The student assembled the Figma screens and prototype, managed the Git repository, and tested the working application locally. External exercise artwork is credited in the application folder.
+I tested Hevy myself and used public documentation to review the other competitors. I developed example scenarios and a provisional persona to explore my design ideas. I have not completed formal participant testing. I used ChatGPT to help organize my research, draft English text, explore design ideas and generate the web application code and exercise catalog. I assembled my screens and clickable prototype in Figma, managed my GitHub repository and tested the application locally. I included credits for the external exercise artwork in the application folder.

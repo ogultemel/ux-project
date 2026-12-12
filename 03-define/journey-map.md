@@ -1,6 +1,6 @@
 # Hypothetical current journey
 
-This is a scenario map for early design, not an observed participant journey.
+I created this hypothetical journey to explore the user experience during the early design stage.
 
 | Stage | Possible action | Possible difficulty | Opportunity |
 |---|---|---|---|
@@ -14,5 +14,5 @@ This is a scenario map for early design, not an observed participant journey.
 I used ChatGPT to structure a hypothetical user journey.
 
 ## Board overview
-The original visual uses an occupied cable station as an example.
+I used an occupied cable station as an example in my original visual.
 ![Journey map](img/journey-map.png)
