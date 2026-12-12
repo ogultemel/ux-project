@@ -6,7 +6,7 @@ Student: Oğul Temel
 Platform: iOS (mobile)  
 Figma design file: https://www.figma.com/design/ttvYQiWKahsa080UFARgM8/ux-project-ogul?node-id=0-1&t=gh3DtxDe31kAFKPb-1  
 FigJam research board: https://www.figma.com/board/kqVh9TlFvoJGDZZA9dk81y/ux-research-ogul?node-id=0-1&t=iUgQwT2k5sPRt2JL-1  
-Prototype: Pending (Step 6)
+Prototype: https://www.figma.com/proto/ttvYQiWKahsa080UFARgM8/ux-project-ogul?node-id=19-482&p=f&viewport=121%2C110%2C0.36&t=p5oLz4qGEp86Bavm-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=19%3A482&page-id=1%3A5 (Step 6)
 
 ## Project history
 
