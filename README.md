@@ -5,7 +5,7 @@ SwapSet helps beginner gym-goers who cannot yet do an unassisted pull-up find a 
 Student: Oğul Temel  
 Platform: iOS (mobile)  
 Figma design file: https://www.figma.com/design/ttvYQiWKahsa080UFARgM8/ux-project-ogul?node-id=0-1&t=gh3DtxDe31kAFKPb-1  
-FigJam research board: Pending  
+FigJam research board: https://www.figma.com/board/kqVh9TlFvoJGDZZA9dk81y/ux-research-ogul?node-id=0-1&t=iUgQwT2k5sPRt2JL-1  
 Prototype: Pending (Step 6)
 
 ## Project history
@@ -26,3 +26,7 @@ I initially explored SwapSet, then researched an alternative concept, RackMap. I
 ChatGPT — assisted with the project outline, draft wording, reference leads and research templates. Student edits and verification: [record actual changes here after reviewing]. Further AI use is documented in each relevant file.
 
 This is a UX prototype, not a medical assessment or an exercise prescription. The proposed strength-based target group still needs participant research and instructor feedback. Example exercise data in the prototype are hypothetical unless explicitly sourced.
+
+## Interactive Figma Prototype
+
+[View SwapSet Prototype](https://www.figma.com/proto/ttvYQiWKahsa080UFARgM8/ux-project-ogul?node-id=19-482&starting-point-node-id=19%3A482&page-id=1%3A5)
