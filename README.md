@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/swapset-icon.png" width="120" alt="SwapSet">
+</p> 
+
 # SwapSet
 
 SwapSet helps beginner gym-goers who cannot yet do an unassisted pull-up find a replacement back exercise when their planned equipment is occupied.
@@ -15,11 +19,11 @@ I initially explored SwapSet, then researched an alternative concept, RackMap. I
 ## Status
 
 - [x] Step 1 · Idea and references (due: session 2)
-- [ ] Step 2 · Benchmark and interviews (due: session 3)
-- [ ] Step 3 · Insights, persona, journey map, problem (due: session 4)
-- [ ] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
-- [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
-- [ ] Step 6 · Prototype, test, case study (due: final review)
+- [x] Step 2 · Benchmark and interviews (due: session 3)
+- [x] Step 3 · Insights, persona, journey map, problem (due: session 4)
+- [x] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
+- [x] Step 5 · UI kit, screens, heuristic review (due: session 6)
+- [x] Step 6 · Prototype, test, case study (due: final review)
 
 ## AI use (whole project)
 
