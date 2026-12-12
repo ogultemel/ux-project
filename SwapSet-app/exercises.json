@@ -1,0 +1,491 @@
+[
+  {
+    "id": "lat-pulldown",
+    "name": "Lat Pulldown (Cable)",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Beginner",
+    "aliases": "pulldown lat pull down",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "seated-row",
+    "name": "Seated Row (Cable)",
+    "muscles": [
+      "Upper back",
+      "Lats"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "seated cable row",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "assisted-pullup",
+    "name": "Assisted Pull-up",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "assisted"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Beginner",
+    "aliases": "assisted chin pullup",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "chest-supported-machine",
+    "name": "Chest-Supported Row",
+    "muscles": [
+      "Upper back",
+      "Lats"
+    ],
+    "equipment": [
+      "rowmachine"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "machine row chest supported",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "single-arm-row",
+    "name": "Single-arm Dumbbell Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "one arm db row bench",
+    "blockedBy": [],
+    "note": "Use a stable bench for support."
+  },
+  {
+    "id": "chest-supported-db",
+    "name": "Chest-Supported Dumbbell Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "incline bench row db",
+    "blockedBy": [],
+    "note": "Use an adjustable bench set to an incline."
+  },
+  {
+    "id": "db-pullover",
+    "name": "Dumbbell Pullover",
+    "muscles": [
+      "Lats",
+      "Chest"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "pattern": "Pullover",
+    "difficulty": "Beginner",
+    "aliases": "db pull over",
+    "blockedBy": [],
+    "note": "Use a stable bench. This movement also involves the chest."
+  },
+  {
+    "id": "bent-over-db",
+    "name": "Bent-Over Dumbbell Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Intermediate",
+    "aliases": "db row standing",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "single-arm-standing",
+    "name": "Single-arm Standing Dumbbell Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Intermediate",
+    "aliases": "unsupported one arm row",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "barbell-row",
+    "name": "Bent-Over Barbell Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Intermediate",
+    "aliases": "bb row barbell",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "pendlay-row",
+    "name": "Pendlay Row",
+    "muscles": [
+      "Upper back",
+      "Lats"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Intermediate",
+    "aliases": "barbell floor row",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "underhand-barbell",
+    "name": "Underhand Barbell Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Intermediate",
+    "aliases": "reverse grip row yates",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "close-grip-pulldown",
+    "name": "Close-Grip Lat Pulldown",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Beginner",
+    "aliases": "neutral grip cable pulldown",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "single-arm-pulldown",
+    "name": "Single-arm Cable Pulldown",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Beginner",
+    "aliases": "one arm lat pull down",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "straight-arm-pulldown",
+    "name": "Straight-arm Cable Pulldown",
+    "muscles": [
+      "Lats"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Pullover",
+    "difficulty": "Beginner",
+    "aliases": "cable pullover straight arm",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "wide-grip-row",
+    "name": "Wide-Grip Cable Row",
+    "muscles": [
+      "Upper back",
+      "Lats"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "wide seated row",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "single-arm-cable-row",
+    "name": "Single-arm Cable Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "one arm cable row",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "face-pull",
+    "name": "Cable Face Pull",
+    "muscles": [
+      "Upper back",
+      "Rear delts"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "rope facepull",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "reverse-fly",
+    "name": "Bent-Over Dumbbell Reverse Fly",
+    "muscles": [
+      "Rear delts",
+      "Upper back"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "pattern": "Horizontal abduction",
+    "difficulty": "Beginner",
+    "aliases": "rear delt fly reverse fly",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "incline-reverse-fly",
+    "name": "Chest-Supported Reverse Fly",
+    "muscles": [
+      "Rear delts",
+      "Upper back"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "pattern": "Horizontal abduction",
+    "difficulty": "Beginner",
+    "aliases": "incline rear delt fly",
+    "blockedBy": [],
+    "note": "Use an adjustable bench set to an incline."
+  },
+  {
+    "id": "band-pulldown",
+    "name": "Resistance Band Lat Pulldown",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Beginner",
+    "aliases": "elastic band pull down",
+    "blockedBy": [],
+    "note": "A secure high anchor and suitable resistance band are required."
+  },
+  {
+    "id": "band-row",
+    "name": "Resistance Band Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "elastic seated row",
+    "blockedBy": [],
+    "note": "A secure anchor or a suitable seated band setup is required."
+  },
+  {
+    "id": "band-pullover",
+    "name": "Straight-arm Band Pulldown",
+    "muscles": [
+      "Lats"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "pattern": "Pullover",
+    "difficulty": "Beginner",
+    "aliases": "band pullover",
+    "blockedBy": [],
+    "note": "A secure high anchor is required."
+  },
+  {
+    "id": "band-face-pull",
+    "name": "Resistance Band Face Pull",
+    "muscles": [
+      "Upper back",
+      "Rear delts"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "band facepull",
+    "blockedBy": [],
+    "note": "A secure anchor near face height is required."
+  },
+  {
+    "id": "pullup",
+    "name": "Pull-up",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "pullupbar"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Advanced",
+    "aliases": "pullup bodyweight",
+    "blockedBy": [
+      "unassisted-pull"
+    ],
+    "note": ""
+  },
+  {
+    "id": "chinup",
+    "name": "Chin-up",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "pullupbar"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Advanced",
+    "aliases": "chinup bodyweight",
+    "blockedBy": [
+      "unassisted-pull"
+    ],
+    "note": ""
+  },
+  {
+    "id": "neutral-pullup",
+    "name": "Neutral-Grip Pull-up",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "pullupbar"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Advanced",
+    "aliases": "neutral grip pullup",
+    "blockedBy": [
+      "unassisted-pull"
+    ],
+    "note": ""
+  },
+  {
+    "id": "band-assisted-pullup",
+    "name": "Band-Assisted Pull-up",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "pullupbar",
+      "band"
+    ],
+    "pattern": "Vertical pull",
+    "difficulty": "Intermediate",
+    "aliases": "assisted band pullup",
+    "blockedBy": [],
+    "note": "Use a suitable assistance band and secure pull-up bar. Assistance needs vary."
+  },
+  {
+    "id": "machine-row-neutral",
+    "name": "Neutral-Grip Machine Row",
+    "muscles": [
+      "Lats",
+      "Upper back"
+    ],
+    "equipment": [
+      "rowmachine"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "machine seated neutral row",
+    "blockedBy": [],
+    "note": ""
+  },
+  {
+    "id": "machine-row-wide",
+    "name": "Wide-Grip Machine Row",
+    "muscles": [
+      "Upper back",
+      "Lats"
+    ],
+    "equipment": [
+      "rowmachine"
+    ],
+    "pattern": "Horizontal pull",
+    "difficulty": "Beginner",
+    "aliases": "machine wide row",
+    "blockedBy": [],
+    "note": ""
+  }
+]
