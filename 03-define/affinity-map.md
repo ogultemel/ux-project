@@ -15,10 +15,11 @@ Product observations and design hypotheses are separated below. Copy each line o
 ## Confidence
 - Observed: Hevy shows exercise illustrations and muscle labels.
 - Observed: No dedicated strength filter was visible in the tested replacement screen.
-- Hypothesis: A visible restriction and a short match explanation could help beginners choose.
+- Hypothesis: A short match explanation and clear movement differences could help users choose.
 
 ## AI use
 I used ChatGPT to draft the grouping and distinguish observed product behavior from design hypotheses.
 
 ## Board overview
+The board image documents the earlier, narrower example scenario.
 ![Affinity map](img/affinity-map.png)

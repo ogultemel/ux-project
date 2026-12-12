@@ -4,7 +4,7 @@ Evidence: [Hevy benchmark](../02-research/benchmark.md), specifically screens 01
 
 1. **Context is lost during replacement.** The unfiltered Hevy replacement screen suggested biceps and abdominal exercises for Lat Pulldown. Design implication: retain the original muscle target by default.
 2. **Equipment filtering alone is not enough.** After choosing Dumbbell, the suggested list still contained shoulder and chest exercises. Design implication: combine equipment availability with the original muscle target. The test did not evaluate the combined muscle and equipment filters.
-3. **Suitability is not explicit.** The tested replacement screen had no visible strength-limitation filter. Design implication: make the chosen limitation visible and exclude unassisted pull-ups in this prototype.
+3. **Suitability is not explicit.** The tested replacement screen had no visible strength-limitation filter. Design implication: show equipment, target muscles and movement differences, and prioritize easier exercises. The original Figma scenario illustrates one specific strength limitation.
 
 Unvalidated user needs: a short interaction, clearer exercise explanations and a temporary change. These require participant research.
 

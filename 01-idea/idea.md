@@ -1,39 +1,29 @@
-# SwapSet — Idea
+# SwapSet — My app idea
 
 ## The idea in one sentence
 
-SwapSet helps beginner gym-goers who cannot yet do an unassisted pull-up find a replacement back exercise when their planned equipment is occupied.
+SwapSet helps gym-goers find a suitable alternative when they cannot perform their planned exercise, using the equipment available to them and the original exercise’s target muscles.
 
 ## Who it is for
 
-- User group: beginner gym-goers who cannot yet complete an unassisted pull-up and train their back using gym equipment.
-- Where I can find five potential participants: gym-going friends, university gym users and local gym communities. I will confirm that each participant fits the target group before interviewing them.
-- Device and situation: a phone on the gym floor during a workout, when the planned back-training equipment is occupied.
+Gym-goers, particularly beginners, who need to replace a planned exercise they cannot perform or cannot access. The first implementation concentrates on back and rear-shoulder exercises rather than all muscle groups.
 
-## The problem (my hypothesis)
+## The problem (hypothesis)
 
-I believe beginners who cannot yet perform an unassisted pull-up may struggle to continue a back workout when their planned equipment is occupied, because some common alternatives require strength or equipment they do not have.
-
-I will look for real examples of waiting, skipping exercises, changing the workout order, asking for help, or searching for alternatives. If participants can switch easily, I will reconsider the hypothesis.
-
-## Platform
-
-iOS mobile app, because the task takes place on the gym floor and should be possible with a few taps.
+A planned exercise may be too difficult or its equipment may be occupied. Finding a relevant alternative can interrupt a workout, especially when users do not know which movements share the original target muscles.
 
 ## Main task
 
-Choose a replacement back exercise when the planned equipment is occupied, using equipment the user reports as available and avoiding options that require an unassisted pull-up. Confirm the change for this session only.
+Choose the exercise to replace → select available equipment → compare alternatives → confirm one for the current session.
+
+## Platform
+
+A mobile-first web application, with an iOS-style Figma prototype. The original research scenario uses a lat pulldown, dumbbells and a bench; it is one example, not the only intended use.
 
 ## Out of scope
 
-1. Injury diagnosis, rehabilitation or personalized medical advice.
-2. Full workout planning, tracking, social networking and accounts.
-3. Live machine occupancy, reservations or integration with gym systems.
-
-## Proposed distinction to investigate
-
-The project focuses on one strength limitation and one in-gym interruption. Existing apps already support exercise replacement. Whether a shorter, beginner-focused flow is useful must be tested, not assumed. The prototype will illustrate the selection process with a small exercise catalogue; it will not guarantee exercise suitability or provide a training prescription.
+Full workout tracking, accounts, live equipment occupancy, medical advice and a complete full-body exercise catalog. Matching is rule-based and does not guarantee individual suitability.
 
 ## AI use
 
-ChatGPT was used to refine the project scope, organize the idea and improve the English wording.
+ChatGPT assisted with concept wording and documentation. The target user and needs remain design hypotheses pending participant validation.

@@ -1,13 +1,13 @@
 # SwapSet — provisional concept
 
-A focused iOS prototype for replacing one back exercise during an interrupted workout. The demonstration uses Lat Pulldown (Cable), available dumbbells and a bench, and a user who cannot yet perform an unassisted pull-up.
+A mobile-first application for replacing a planned exercise when the user cannot perform it or cannot access its equipment. The initial Figma demonstration uses Lat Pulldown (Cable), available dumbbells and a bench, and a specific strength limitation. The working web application uses a searchable 30-exercise back and rear-shoulder catalog; this is the initial implementation scope, not the full product vision.
 
 Concept alternatives considered for design: search-first library; guided three-step replacement; full workout editor. The guided flow is the proposed direction because it keeps the original exercise context while collecting only relevant information. This is a design choice, not a user-tested conclusion.
 
 ## Core screens (390 × 844)
 1. Home — Find a replacement
-2. Select exercise — choose Lat Pulldown (Cable)
-3. Available equipment — Dumbbells, Bench; strength limitation displayed
+2. Select exercise — choose an exercise (e.g. Lat Pulldown (Cable))
+3. Available equipment — choose available equipment; original Figma scenario displays a specific strength limitation
 4. Alternatives — relevant example results and why they match
 5. Exercise details — example Single-arm Dumbbell Row, equipment, target and guidance to review suitability
 6. Swap confirmed — replacement selected for this session only

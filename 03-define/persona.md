@@ -1,8 +1,8 @@
 # Provisional persona — hypothesis, not a research participant
 
-**Alex**, fictional beginner gym-goer. Uses a phone between sets, trains back with gym equipment and cannot yet perform an unassisted pull-up.
+**Alex**, fictional beginner gym-goer. Uses a phone between sets and sometimes cannot perform a planned movement or access the equipment. In the original example, Alex trains back and cannot yet perform an unassisted pull-up.
 
-**Goal:** Continue a planned back workout when the cable machine is busy.
+**Goal:** Continue the workout by finding a relevant replacement for an exercise that is too difficult or unavailable.
 
 **Potential frustrations:** unfamiliar exercise names, irrelevant replacement options, uncertainty over required equipment, and an unnecessary change to a full workout plan.
 

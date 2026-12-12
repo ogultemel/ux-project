@@ -2,7 +2,7 @@
 
 Date: 9 December 2026
 
-I used Hevy on my own iPhone with Lat Pulldown already added to an active workout. The task was to find an alternative back exercise using available equipment without requiring an unassisted pull-up.
+I used Hevy on my own iPhone with Lat Pulldown already added to an active workout. The original benchmark task was a specific example of the broader exercise-replacement problem: find an alternative back exercise using available equipment without requiring an unassisted pull-up.
 
 - I opened the exercise options and selected Replace Exercise.
 - The first list included unrelated muscle groups.

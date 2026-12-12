@@ -2,7 +2,7 @@
 
 ## Main task
 
-Find and select a replacement for a lat pulldown when the machine is occupied, dumbbells and a bench are available, and the user cannot perform an unassisted pull-up.
+The original benchmark used a specific example: find and select a replacement for a lat pulldown when the machine is occupied, dumbbells and a bench are available, and the hypothetical user cannot perform an unassisted pull-up. The broader product task is to replace any planned exercise the user cannot perform or access within the supported catalog.
 
 ## Method
 
@@ -123,7 +123,7 @@ Older reviews may describe previous versions. Two verified 1–2-star excerpts p
 
 ## Gaps to investigate
 
-The competitors already support exercise replacement, and some personalize recommendations using experience level and equipment. A potential opportunity for SwapSet is a shorter, standalone workflow combining equipment that is available at this moment with one explicit strength limitation. None of the reviewed sources demonstrates that exact workflow, but this is not proof that competitors lack it. Interviews and direct testing are needed to determine whether the difference is meaningful.
+The competitors already support exercise replacement, and some personalize recommendations using experience level and equipment. A potential opportunity for SwapSet is a shorter, standalone workflow retaining the original muscle target while filtering by equipment that is available at this moment and explaining movement differences. None of the reviewed sources demonstrates that exact workflow, but this is not proof that competitors lack it. Interviews and direct testing are needed to determine whether the difference is meaningful.
 
 ## AI use
 I used ChatGPT to research public product documentation, organize the comparison and draft the English analysis. I tested Hevy myself and captured the screenshots. Fitbod and JEFIT were reviewed through documentation rather than tested directly.

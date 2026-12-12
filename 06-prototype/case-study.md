@@ -1,17 +1,9 @@
-# Case study — eight slides
+# SwapSet — Case study summary
 
-Pending completed project. Add one or two sentences per heading, based on actual research and design.
+SwapSet helps gym-goers find a suitable alternative when they cannot perform their planned exercise, using the equipment available to them and the original exercise’s target muscles.
 
-1. The person and the problem — persona, one actual quote, problem statement (30 s).
-2. What you did to find out — interviews, observation, benchmark, counts (30 s).
-3. What you learned — three insights, where the hypothesis was wrong (45 s).
-4. The concept — value proposition and scope (30 s).
-5. Structure — sitemap and user flow (30 s).
-6. The prototype — live main journey on phone (60 s).
-7. The test and the fixes — three testers, surprising finding, before/after (45 s).
-8. Next — future testing and self-evaluation (30 s).
+The original UX research used a focused back-training scenario. The Hevy walkthrough identified friction in finding the replacement action and relevance of equipment-only results. The persona, affinity map and journey are provisional design hypotheses. Figma contains eight screens and a clickable example journey. The web implementation supports live search, equipment filtering, ranked results, dynamic details, confirmation, undo and recovery states using a 30-exercise back and rear-shoulder catalog.
 
-Export the eight Figma frames as `case-study.pdf` in this folder.
+[Interactive Figma prototype](https://www.figma.com/proto/ttvYQiWKahsa080UFARgM8/ux-project-ogul?node-id=19-482&starting-point-node-id=19%3A482&page-id=1%3A5) · [Run the web application](../SwapSet-app/README.md)
 
-## AI use
-ChatGPT — supplied a blank structure based on the course presentation. Record further use and actual student edits here.
+Formal participant usability testing is not claimed. ChatGPT assisted with documentation, design recommendations and implementation.
